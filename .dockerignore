@@ -1,0 +1,8 @@
+target/
+.idea/
+.claude/
+*.iml
+.git/
+HELP.md
+Dockerfile
+.dockerignore
